@@ -1,3 +1,5 @@
+export const instant = false
+
 import { createServerClient } from "@supabase/ssr";
 import { cookies } from "next/headers";
 
